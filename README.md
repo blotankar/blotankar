@@ -23,7 +23,7 @@ JavaScript • TypeScript • Python • C++ • Java
 React • Tailwind • HTML • CSS
 
 ### 🔹 Backend
-Node.js • Express • MongoDB • SQL
+Node.js • MongoDB • SQL
 
 ### 🔹 Tools & Others
 Git • Figma
